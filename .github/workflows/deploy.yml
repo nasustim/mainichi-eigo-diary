@@ -31,7 +31,7 @@ jobs:
       - name: Install Trunk
         uses: taiki-e/install-action@v2.90.14
         with:
-          tool: trunk@0.21.14
+          tool: trunk@0.22.3
 
       - name: Build
         # Site is served from a project subpath on GitHub Pages.
